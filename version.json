@@ -1,0 +1,12 @@
+{
+  "latestVersion": "1.04",
+  "releaseDate": "2026-12-01",
+  "mandatory": false,
+  "changelog": [
+    "Lanzamiento oficial de CORE BREAKER: ODYSSEY.",
+    "Sector Ares-IX y Planeta 2: Glaceal Boreal disponibles.",
+    "Sistema de Pase Galáctico VIP activado."
+  ],
+  "androidApkUrl": "https://github.com/CamoDigital/core-breaker-updates/releases/latest",
+  "pcDownloadUrl": "https://github.com/CamoDigital/core-breaker-updates/releases/latest"
+}
